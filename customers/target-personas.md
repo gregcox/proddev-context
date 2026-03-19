@@ -8,7 +8,7 @@ lastUpdated: 2026-03-18
 
 # Target Personas
 
-## Power User - "Alex"
+## Power User - "Alan"
 - Uses the product daily for core workflows
 - Values efficiency and keyboard shortcuts
 - Wants advanced features and customization
