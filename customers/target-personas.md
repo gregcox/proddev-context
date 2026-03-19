@@ -14,7 +14,7 @@ lastUpdated: 2026-03-18
 - Wants advanced features and customization
 - Low tolerance for bugs or downtime
 
-## Casual User - "Jordan"
+## Casual User - "Julie"
 - Uses the product weekly for specific tasks
 - Values simplicity and clear guidance
 - Prefers defaults over configuration
